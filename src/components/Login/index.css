@@ -1,0 +1,126 @@
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image:linear-gradient(
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.5)
+    ), url('https://images.unsplash.com/photo-1558769132-cb1aea458c5e?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-size: cover;
+    height: 100vh;
+}
+
+.login-page{
+    background-color: #fff;
+    min-height: 50vh;
+    width: 80%;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.logos{
+    width: 130px;
+    height: 80px;
+}
+.forms {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    height: 50%;
+}
+.inputContainer {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin-bottom: 10px;
+}
+.label{
+    align-self: flex-start;
+    font-family: 'Courier New', Courier, monospace;
+    color: #929090;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+.input {
+    outline: none;
+    padding: 5px;
+    min-height: 20px;
+    background-color: #dde6f5;
+    border-radius: 5px;
+    border-style: solid;
+    border-width: 1px;
+}
+.login-button {
+    background-color: rgb(62, 62, 255);
+    width: 100%;
+    padding: 10px 5px 10px 5px;
+    color: #fff;
+    border-width: 0px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 10px;
+} 
+.error {
+    color: rgb(241, 57, 57);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 15px;
+    min-height: 20px;   /* 🔑 reserve space */
+    font-weight: 600;
+}
+
+.hide {
+    visibility: hidden;
+}
+
+.show {
+    visibility: visible;
+}
+.account-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+}
+.link-account {
+    text-decoration: none;
+    color: rgb(40, 40, 224);
+}
+@media screen and (min-width: 768px) {
+    .login-page{
+        width: 60%;
+    }
+    .logos{
+        width: 180px;
+        height: 120px;
+    }
+    .forms{
+        height: 40%;
+    }
+    .input{
+        height: 30px;
+    }
+}
+
+@media screen and (min-width: 992px) {
+    .login-page{
+        width: 30%;
+        height: 60vh;
+    }
+    .logos{
+        width: 200px;
+        height: 130px;
+    }
+    .forms{
+        height: 50%;
+    }
+    .label {
+        font-size: 18px;
+    }
+    .input{
+        height: 35px;
+    }
+}

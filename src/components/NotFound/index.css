@@ -1,0 +1,43 @@
+.notFoundContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.not-heading {
+  font-size: 30px;
+  font-weight: 800;
+  color: rgb(91, 91, 91);
+  margin-bottom: 0px;
+}
+.not-para {
+  font-size: 10px;
+  font-weight: 500;
+  color: rgb(91, 91, 91);
+  text-align: center;
+}
+.sub-para {
+  font-size: 20px;
+  font-weight: 700;
+  color: rgb(91, 91, 91);
+}
+
+@media screen and (min-width: 768px) {
+  .not-heading {
+    font-size: 100px;
+    font-weight: 800;
+    color: rgb(91, 91, 91);
+    margin-bottom: 0px;
+  }
+  .not-para {
+    font-size: 20px;
+    font-weight: 500;
+    color: rgb(91, 91, 91);
+  }
+  .sub-para {
+    font-size: 30px;
+    font-weight: 700;
+    color: rgb(91, 91, 91);
+  }
+}

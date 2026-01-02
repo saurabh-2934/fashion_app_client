@@ -1,0 +1,65 @@
+@import url("https://fonts.googleapis.com/css2?family=Great+Vibes&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+.account-container-profile {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("https://images.unsplash.com/photo-1765873360271-87e54f936308?q=80&w=1175&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  background-size: cover;
+  height: calc(100vh - 60px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-section {
+  background-color: rgb(236, 238, 240);
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.profile-icon {
+  font-size: 100px;
+  color: rgb(156, 156, 156);
+}
+.profile_img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+}
+.description {
+  font-family: "Roboto";
+  font-style: normal;
+}
+.name {
+  font-family: "Great Vibes", cursive;
+  font-weight: 700;
+  font-style: normal;
+}
+.para {
+  font-size: 15px;
+  color: rgb(74, 75, 75);
+}
+.prime-link {
+  text-decoration: none;
+  color: blue;
+}
+.primeView {
+  font-size: 20px;
+  color: rgb(57, 4, 205);
+  display: flex;
+  font-weight: 500;
+  align-items: center;
+}
+.check {
+  width: 30px;
+  height: 20px;
+  margin-left: 5px;
+}
+
+@media screen and (min-width: 768px) {
+  .profile-section {
+    width: 30%;
+  }
+}

@@ -1,0 +1,101 @@
+@import url("https://fonts.googleapis.com/css2?family=Great+Vibes&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik+Gemstones&family=Tagesschrift&display=swap");
+
+.cart-list {
+  background-color: rgb(246, 244, 244);
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  border-radius: 5px;
+  margin-bottom: 5px;
+}
+.imageCart {
+  width: 100px;
+  height: 130px;
+  border-radius: 5px;
+  margin-right: 10px;
+}
+.cart-heading {
+  font-family: "Roboto";
+  color: rgb(45, 45, 45);
+  margin-bottom: 0px;
+}
+.cart-brand {
+  font-family: "Roboto";
+  color: rgb(94, 94, 94);
+  font-size: 15px;
+  margin-bottom: 0px;
+}
+.price-delete-container {
+  display: flex;
+  justify-content: space-between;
+}
+.deleteBtn {
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: rgb(67, 67, 67);
+}
+.price-cart {
+  display: flex;
+  align-items: center;
+  font-family: "Roboto";
+  color: rgb(67, 64, 248);
+}
+.totatlAmt {
+  font-family: "Roboto";
+  color: rgb(122, 122, 122);
+  font-size: 20px;
+  margin-bottom: 0px;
+}
+.totalPrice {
+  color: rgb(20, 2, 70);
+}
+.total-cart-item {
+  font-family: "Roboto";
+  color: rgb(96, 95, 95);
+  font-size: 15px;
+}
+.checkout-button {
+  background-color: rgb(62, 62, 255);
+  width: 150px;
+  padding: 10px 5px 10px 5px;
+  color: #fff;
+  border-width: 0px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+.checkout-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+@media screen and (min-width: 576px) {
+  .cart-functionality {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+  }
+  .checkout-button {
+    width: 200px;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .cart-list {
+    width: 80%;
+  }
+
+  .price-delete-container {
+    width: 20%;
+  }
+  .price-cart {
+    font-size: 25px;
+  }
+  .checkout-button {
+    width: 300px;
+  }
+}

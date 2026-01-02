@@ -1,0 +1,113 @@
+@import url("https://fonts.googleapis.com/css2?family=Great+Vibes&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik+Gemstones&family=Tagesschrift&display=swap");
+.specific-product-details {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.imageItem {
+  width: 200px;
+  border-radius: 10px;
+}
+.product-description {
+  padding: 10px;
+}
+.product-heading {
+  font-family: "Roboto";
+  font-weight: 800;
+  font-size: 40px;
+  color: rgb(51, 52, 52);
+}
+.price-container {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 0;
+}
+.review-container {
+  display: flex;
+  align-items: center;
+}
+.reviews {
+  font-family: "Roboto";
+  color: rgb(51, 52, 52);
+  margin-left: 10px;
+}
+.product-price {
+  font-family: "Roboto";
+  font-weight: 700;
+  font-size: 25px;
+  color: rgb(51, 58, 58);
+  display: flex;
+  align-items: center;
+  margin-right: 30px;
+}
+.description {
+  font-family: "Roboto";
+  font-size: 20px;
+  color: rgb(76, 78, 78);
+}
+
+.avilability {
+  font-family: "Roboto";
+  font-size: 20px;
+  color: rgb(37, 36, 36);
+  font-weight: 600;
+}
+
+.span {
+  font-family: "Roboto";
+  font-size: 20px;
+  color: rgb(103, 103, 103);
+  font-weight: 400;
+}
+.avilability-2 {
+  font-family: "Roboto";
+  font-size: 20px;
+  color: rgb(37, 36, 36);
+  font-weight: 600;
+  padding-bottom: 15px;
+  border-bottom: 1px solid rgb(139, 137, 137);
+}
+.qunatity-btns {
+  display: flex;
+  align-items: center;
+  color: rgb(64, 64, 64);
+}
+.btns {
+  background: transparent;
+  border: none;
+}
+.btn-icon {
+  font-size: 30px;
+  color: rgb(64, 64, 64);
+  cursor: pointer;
+}
+.add-to-cart-btn {
+  background-color: rgb(62, 62, 255);
+  width: 100px;
+  padding: 10px 5px;
+  color: #fff;
+  border: 0;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.add-to-cart-btn:hover {
+  background-color: rgb(4, 4, 192);
+}
+
+@media screen and (min-width: 768px) {
+  .specific-product-details {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+  .product-description {
+    padding: 0;
+    width: 60%;
+    height: 40%;
+  }
+  .imageItem {
+    width: 250px;
+    height: 400px;
+  }
+}

@@ -1,0 +1,67 @@
+@import url("https://fonts.googleapis.com/css2?family=Great+Vibes&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik+Gemstones&family=Tagesschrift&display=swap");
+.payemt-success {
+  height: calc(100vh - 60px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.payment-description {
+  width: 80%;
+  height: 50%;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.check-success {
+  font-size: 50px;
+  color: rgb(4, 150, 70);
+  margin-bottom: 20px;
+}
+.success-heading {
+  font-family: "Roboto";
+  font-size: 15px;
+  color: rgb(80, 80, 80);
+}
+.success-para {
+  font-family: "Roboto";
+  font-size: 12px;
+  color: rgb(110, 110, 110);
+  text-align: center;
+}
+@media screen and (min-width: 768px) {
+  .payment-description {
+    width: 60%;
+  }
+  .check-success {
+    font-size: 80px;
+  }
+  .success-heading {
+    font-family: "Roboto";
+    font-size: 30px;
+  }
+  .success-para {
+    font-family: "Roboto";
+    font-size: 18px;
+  }
+}
+@media screen and (min-width: 991px) {
+  .payment-description {
+    width: 40%;
+  }
+  .check-success {
+    font-size: 80px;
+  }
+  .success-heading {
+    font-family: "Roboto";
+    font-size: 30px;
+  }
+  .success-para {
+    font-family: "Roboto";
+    font-size: 18px;
+  }
+}

@@ -1,0 +1,134 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600&display=swap");
+
+/* ---------- COMMON ---------- */
+.search-input-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgb(241, 247, 251);
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+.popup-open-search-input {
+  display: none;
+}
+
+.search-input {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: "Roboto";
+  width: 100%;
+}
+
+.search-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.search-icon {
+  font-size: 24px;
+}
+.oval {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50vh;
+}
+
+/* ---------- MOBILE ---------- */
+.products-container-mob {
+  display: flex;
+  align-items: center;
+}
+.failure-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 90%;
+}
+
+.no-item {
+  width: 50%;
+}
+
+.failure-heading {
+  font-family: "Roboto";
+  font-size: 30px;
+  color: rgb(57, 57, 57);
+  margin-bottom: 0px;
+}
+.failure-para {
+  font-family: "Roboto";
+  font-size: 15px;
+  color: rgb(98, 98, 98);
+}
+@media screen and (max-width: 767px) {
+  body {
+    overflow: auto;
+  }
+
+  .no-item {
+    width: 30%;
+  }
+
+  .products-container-desktop {
+    display: none;
+  }
+
+  .all-products-scroll {
+    height: calc(100vh - 160px);
+    overflow-y: auto;
+  }
+}
+
+/* ---------- DESKTOP ---------- */
+@media screen and (min-width: 768px) {
+  body {
+    overflow: hidden;
+  }
+  .no-item {
+    width: 20%;
+  }
+  .search-input-container {
+    width: 50%;
+  }
+  .products-container-mob,
+  .all-products-scroll {
+    display: none;
+  }
+
+  .products-container-desktop {
+    display: flex;
+    height: calc(100vh - 60px); /* header height */
+  }
+
+  .desktop-product-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 10px;
+  }
+
+  .products-heading-sortby-desktop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  /* ONLY THIS SCROLLS */
+  .desktop-all-products-scroll {
+    flex: 1;
+    overflow-y: auto;
+    padding-bottom: 20px;
+    scroll-behavior: smooth;
+  }
+
+  /* optional: hide scrollbar */
+  .desktop-all-products-scroll::-webkit-scrollbar {
+    width: 0;
+  }
+}
